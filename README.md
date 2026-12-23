@@ -1,8 +1,8 @@
-# **Quantum Physics Problems [ΓΘΕ204]**
+# **Topics in Quantum Physics [ΓΘΕ204]**
 
 ## **Brief discription**
 
-This directory contains `Jupyter Notebooks` for the `SymPy` courses, as part of the undergraduate course of **[Quantum Physics Problems](https://www.physics.auth.gr/courses/234) [ΓΘΕ204]** at Physics Department AUTh. The following notebooks are included.
+This directory contains `Jupyter Notebooks` for the `SymPy` courses, as part of the undergraduate course of **[Topics in Quantum Physics](https://www.physics.auth.gr/en/course/topics-in-quantum-physics/) [ΓΘΕ204]** at Physics Department AUTh. The following notebooks are included.
 
 ## **Jupyter Notebooks**
 
